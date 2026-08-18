@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "330701703344",
+    "project_id": "com-dgx-rotinadgx-6100e",
+    "storage_bucket": "com-dgx-rotinadgx-6100e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:330701703344:android:90a486ecf6cfa5e8b59375",
+        "android_client_info": {
+          "package_name": "com.dgx.rotinadgx"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzx2WkBaRRbW_hIZlFZWl42lISJBpWjig"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
